@@ -104,7 +104,7 @@ Not yet verified:
 - **s.19 for a joint petition.** Reading s.19(ii) "respondent" as either spouse. *APS v. Nil*, 2026 LiveLaw (Mad) 432 is reported to support it. That's persuasive and unread, and no Delhi ruling was found.
 - **Leap-day starts.** 29 February plus a year is treated as 28 February, under the corresponding-date rule. No Indian ruling on leap-day starts has been read.
 
-The research behind the design is in [docs/research.md](docs/research.md). The first spec and much of the code were drafted with AI tools, then checked by hand against the statute, the Delhi rules and the judgments. [docs/spec-review.md](docs/spec-review.md) records where that check overruled the draft, and it wins where the two disagree.
+The research behind the design is in [docs/research.md](docs/research.md). The first spec was drafted with Kiro and much of the code with Claude Code, then checked by hand against the statute, the Delhi rules and the judgments. [docs/spec-review.md](docs/spec-review.md) records where that check overruled the draft, and it wins where the two disagree.
 
 ## Contributing
 
